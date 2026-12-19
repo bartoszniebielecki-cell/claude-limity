@@ -1,0 +1,5 @@
+{
+  "name": "claude-limity",
+  "owner": { "name": "bartoszniebielecki-cell" },
+  "plugins": [{ "name": "limity", "source": "./" }]
+}

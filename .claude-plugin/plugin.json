@@ -1,0 +1,1 @@
+{ "name": "limity", "version": "0.1.0", "description": "Panel z procentem pozostałego limitu: 5-godzinnego i tygodniowego", "types": "./types/index.d.ts", "license": "MIT" }
